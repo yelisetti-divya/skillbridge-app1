@@ -1,33 +1,34 @@
+# Environment files
+.env
+server/.env
+client/.env
+
 # Node modules
 node_modules/
+client/node_modules/
+server/node_modules/
 
-# Environment variables
-.env
+# Angular build folders
+dist/
+client/dist/
+
+# Uploads folder (images uploaded by server)
+server/uploads/
+
+# Angular cache
+client/.angular/
 
 # Logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 logs/
-*.log
 
-# Build output
-dist/
-build/
-tmp/
-temp/
-
-# Angular
-.angular/
+# IDE settings
 .vscode/
+.idea/
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
-
-# IDE
-.idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
